@@ -1,0 +1,19 @@
+This repository archives codes that were used in the Nicotiana attenuata and Nicotiana obtusifolia genome assembly and genome annotation project.
+
+Codes were used in the MOGON II cluster (Johannes Gutenberg University Mainz, Germany).
+
+Explanation of Major Steps (in brief) for Nicotiana attenuata:
+
+Repeat-masking of the genome assembly.
+BRAKER3: Predict genes using RNA-Seq reads and protein evidence.
+Filtering: Remove short and TE-contaminated gene models.
+BUSCO: Assess completeness of genome and gene models.
+LTR Assembly Index (LAI): Assess genome assembly quality.
+Explanation of Major Steps (in brief) for Nicotiana obtusifolia:
+
+Repeat-masking of the genome assembly.
+BRAKER3 (two rounds): Predict genes using RNA-Seq reads and protein evidence. One round with only Iso-seq data (RNA-Seq) and one round with only Illumina data (RNA-Seq).
+TSEBRA: Merge the results obtained from two separate BRAKER3 runs for a refined gene set.
+Filtering: Remove short and TE-contaminated gene models.
+BUSCO: Assess completeness of genome and gene models.
+LTR Assembly Index (LAI): Assess genome assembly quality.
