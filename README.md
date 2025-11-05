@@ -4,16 +4,17 @@ Codes were used in the MOGON II cluster (Johannes Gutenberg University Mainz, Ge
 
 Explanation of Major Steps (in brief) for Nicotiana attenuata:
 
-Repeat-masking of the genome assembly.
-BRAKER3: Predict genes using RNA-Seq reads and protein evidence.
-Filtering: Remove short and TE-contaminated gene models.
-BUSCO: Assess completeness of genome and gene models.
-LTR Assembly Index (LAI): Assess genome assembly quality.
+1. Repeat-masking of the genome assembly.
+2. BRAKER3: Predict genes using RNA-Seq reads and protein evidence.
+3. Filtering: Remove short and TE-contaminated gene models.
+4. BUSCO: Assess completeness of genome and gene models.
+5. LTR Assembly Index (LAI): Assess genome assembly quality.
+
 Explanation of Major Steps (in brief) for Nicotiana obtusifolia:
 
-Repeat-masking of the genome assembly.
-BRAKER3 (two rounds): Predict genes using RNA-Seq reads and protein evidence. One round with only Iso-seq data (RNA-Seq) and one round with only Illumina data (RNA-Seq).
-TSEBRA: Merge the results obtained from two separate BRAKER3 runs for a refined gene set.
-Filtering: Remove short and TE-contaminated gene models.
-BUSCO: Assess completeness of genome and gene models.
-LTR Assembly Index (LAI): Assess genome assembly quality.
+1. Repeat-masking of the genome assembly.
+2. BRAKER3 (two rounds): Predict genes using RNA-Seq reads and protein evidence. One round with only Iso-seq data (RNA-Seq) and one round with only Illumina data (RNA-Seq).
+3. TSEBRA: Merge the results obtained from two separate BRAKER3 runs for a refined gene set.
+4. Filtering: Remove short and TE-contaminated gene models.
+5. BUSCO: Assess completeness of genome and gene models.
+6. LTR Assembly Index (LAI): Assess genome assembly quality.
